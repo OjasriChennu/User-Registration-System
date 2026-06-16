@@ -1,2 +1,2 @@
-# UserManagementProject
-Java JDBC User Management System with MySQL
+# User-Registration-System
+Java JDBC User Registration System with MySQL
